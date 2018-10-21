@@ -21,4 +21,4 @@ CMake Error at external/CMakeLists.txt:48 (set_property):
 -- Found libunbound include (unbound.h) in /usr/include
 ```
 
-**TIPS** git clone --recursive https://github.com/monero-classic/monero.git
+**TIPS**  `git clone --recursive https://github.com/monero-classic/monero.git`
